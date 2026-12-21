@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creator Logic — Legal & Support</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: #131b2e;
+      --accent: #22d3ee;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: rgba(255, 255, 255, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 32px 16px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+    }
+    h1 { margin-top: 0; font-size: 26px; color: #fff; }
+    .badge {
+      display: inline-block;
+      background: rgba(34, 211, 238, 0.14);
+      color: var(--accent);
+      border: 1px solid rgba(34, 211, 238, 0.4);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    p { color: var(--muted); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin: 22px 0;
+    }
+    .link-card {
+      display: block;
+      text-decoration: none;
+      background: #0b0f17;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      color: #fff;
+      transition: border-color 0.2s;
+    }
+    .link-card:hover { border-color: var(--accent); }
+    .link-card h2 { margin: 0 0 6px; font-size: 17px; color: var(--accent); }
+    .link-card span { font-size: 13px; color: var(--muted); }
+    .footer {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="badge">Creator Logic (com.creatorlogic.app)</div>
+    <h1>Creator Logic — Official Legal &amp; Support</h1>
+    <p>
+      Creator Logic helps YouTube creators discover fresh niche video topics, write retention-focused scripts,
+      review video analytics, and estimate monetization milestones using read-only YouTube Studio insights.
+    </p>
+
+    <div class="grid">
+      <a class="link-card" href="./privacy.html">
+        <h2>Privacy Policy &rarr;</h2>
+        <span>Data collection, YouTube API Limited Use compliance, and Account Deletion policy.</span>
+      </a>
+      <a class="link-card" href="./terms.html">
+        <h2>Terms of Service &rarr;</h2>
+        <span>Eligibility (18+), Virtual Coins, AI content disclaimers, and acceptable use.</span>
+      </a>
+    </div>
+
+    <div class="footer">
+      <strong>Support &amp; Data Deletion Requests:</strong>
+      <a href="mailto:creatorlogic.support@gmail.com">creatorlogic.support@gmail.com</a><br />
+      Creator Logic is an independent app and is not affiliated with, endorsed by, or sponsored by YouTube or Google LLC.
+    </div>
+  </div>
+</body>
+</html>
